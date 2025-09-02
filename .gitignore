@@ -1,57 +1,9 @@
-# === Python 編譯產物 ===
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-*.so
-
-# === 虛擬環境 ===
-.venv/
 venv/
-ENV/
-env/
-
-# === 系統檔案 ===
-.DS_Store
-Thumbs.db
-
-# === 機密設定檔 ===
 .env
-.env.*
-
-# === 資料庫檔案 ===
-*.db
-*.sqlite3
-
-# === IDE / 編輯器 ===
-.vscode/
-.idea/
-
-# === Log 檔 ===
-*.log
-
-# === 大檔或暫存資料夾 ===
-argos_packages/
-tesseract/
-0.photo_test/
-outputs/
-datasets/
-checkpoints/
-logs/
-
-# === 測試媒體檔 ===
-*.gif
-*.png
-*.jpg
-*.jpeg
+__pycache__/
+*.pyc
+.DS_Store
+data/**
 *.mp4
 *.mov
-*.avi
-*.mkv
-*.webm
-*.wav
-*.flac
-
-# === 可執行檔 (若不是程式必要檔) ===
-*.exe
-*.bat
+learning.db
