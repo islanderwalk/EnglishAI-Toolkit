@@ -1,0 +1,13 @@
+PyQt6
+PyQt6-WebEngine
+argostranslate
+openai
+opencc
+gpt4all
+spacy
+benepar
+python-dotenv
+pytesseract
+numpy
+opencv-python
+Pillow
