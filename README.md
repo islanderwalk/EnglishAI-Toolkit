@@ -4,6 +4,24 @@
 
 ---
 
+## 🖼️ 執行畫面
+
+以下畫面來自專案原始執行截圖，可作為功能真實性的佐證。
+
+<p align="center">
+  <img src="0.photo_test/%7B2B247D0F-BE3E-40D9-A4C7-87E733277A0F%7D.png" width="46%" />
+  <img src="0.photo_test/%7B2DDF42C6-54E2-42C7-91FC-C0583DBAE9BC%7D.png" width="46%" />
+</p>
+
+<p align="center">
+  <img src="0.photo_test/%7B9A6A162C-6517-42BB-9700-5C2C09379119%7D.png" width="46%" />
+  <img src="0.photo_test/%7BF61D2C48-025B-45D7-BE1C-02AF638E6C65%7D.png" width="46%" />
+</p>
+
+這些畫面對應的是本專案的桌面 UI 與核心模組流程，適合在 GitHub 與履歷外部連結中快速證明它不是只有概念說明，而是有實際完成的可操作工具。
+
+---
+
 ## 🔍 專案簡介
 
 此專案提供以下功能：
